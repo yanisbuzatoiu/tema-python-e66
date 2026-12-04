@@ -54,7 +54,7 @@ Pe axa orizontală apare numărul înregistrării. Pe axa verticală apar valori
 | Teste pentru problema 1 | Șase teste pytest pentru constructor și moștenire, cele două contoare, afișarea valorilor și rularea E66. |
 | Interfață pentru problema 2 | Flask servește cele trei grafice pe o pagină locală. Ruta `/` din `problema2/interfata.py` reutilizează funcția de trasare. Două teste suplimentare verifică datele graficelor și răspunsul paginii. |
 | Git și GitHub | Ramura individuală `E66-Buzatoiu-Yanis-Daniel` este pregătită în pachetul Git. Publicarea pe GitHub și URL-ul de predare sunt în așteptare. |
-| Referințe suplimentare | Documentația oficială este listată mai jos pentru a fi prezentată cadrului didactic. Acordarea bonusului îi revine cadrului didactic. |
+| Referințe suplimentare | Secțiunea 6 indică sursele și aplicarea lor în cod. README-ul repository-ului prezintă exemplele propuse cadrului didactic. |
 
 Pentru predare, directorul `Buzatoiu.Yanis.Daniel` se așază în `Shared/rezolvare.tema.de.parcurs/<grupa>/E66/`, în grupa confirmată pe platforma cursului. Subdirectoarele `problema1` și `problema2` conțin sursele ambelor probleme.
 
@@ -63,7 +63,7 @@ Pentru predare, directorul `Buzatoiu.Yanis.Daniel` se așază în `Shared/rezolv
 - **Materialele cursului.** `Tema1.v0.3.pdf` pentru formule, coloane și stiluri. `employee.py` pentru clasa de bază. `data.pdf` pentru verificarea CSV-ului.
 - **Python.** Moștenirea și suprascrierea metodelor din `Manager`. [Classes](https://docs.python.org/3/tutorial/classes.html#inheritance)
 - **Pandas.** Încărcarea unui fișier CSV și interpretarea celulelor goale. [pandas.read_csv](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html)
-- **Matplotlib.** Codul markerului diamant pentru cazul E66 și randarea figurilor web în memorie. [Markers](https://matplotlib.org/stable/api/markers_api.html) · [Embed in a web application server](https://matplotlib.org/stable/gallery/user_interfaces/web_application_server_sgskip.html)
-- **Flask.** Rute, șabloane și testarea paginii cu clientul de test. [Quickstart](https://flask.palletsprojects.com/en/stable/quickstart/) · [Testing Flask Applications](https://flask.palletsprojects.com/en/stable/testing/)
-- **pytest.** Verificarea textului afișat de metode cu fixture-ul `capsys`. [Capturing stdout and stderr](https://docs.pytest.org/en/stable/how-to/capture-stdout-stderr.html)
+- **Matplotlib.** Tabelul de markeri identifică diamantul. Exemplul Flask arată cum se salvează o figură ca PNG în memorie cu `BytesIO`. Pagina E66 încorporează astfel cele trei grafice din CSV. [Markers](https://matplotlib.org/stable/api/markers_api.html) · [Embed in a web application server](https://matplotlib.org/stable/gallery/user_interfaces/web_application_server_sgskip.html)
+- **Flask.** Clientul de test cere ruta `/` din pytest. În proiect, testul verifică răspunsul HTTP 200 și cele trei imagini din pagină. [Quickstart](https://flask.palletsprojects.com/en/stable/quickstart/) · [Testing Flask Applications](https://flask.palletsprojects.com/en/stable/testing/)
+- **pytest.** Exemplul cu `capsys.readouterr().out` permite verificarea exactă a afișării. La problema 1, testul dă managerului două taskuri și verifică lista celor două stări în ordinea lor. [Capturing stdout and stderr](https://docs.pytest.org/en/stable/how-to/capture-stdout-stderr.html)
 - **ChatGPT.** Asistență la verificarea proiectului, structurarea testelor și redactarea documentației.
