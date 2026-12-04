@@ -53,7 +53,7 @@ Pe axa orizontală apare numărul înregistrării. Pe axa verticală apar valori
 | --- | --- |
 | Teste pentru problema 1 | Șase teste pytest pentru constructor și moștenire, cele două contoare, afișarea valorilor și rularea E66. |
 | Interfață pentru problema 2 | Flask servește cele trei grafice pe o pagină locală. Ruta `/` din `problema2/interfata.py` reutilizează funcția de trasare. Două teste suplimentare verifică datele graficelor și răspunsul paginii. |
-| Git și GitHub | Ramura individuală `E66-Buzatoiu-Yanis-Daniel` este pregătită în pachetul Git. Publicarea pe GitHub și URL-ul de predare sunt în așteptare. |
+| Git și GitHub | Repository [github.com/yanisbuzatoiu/tema-python-e66](https://github.com/yanisbuzatoiu/tema-python-e66). Soluțiile sunt în [ramura individuală E66-Buzatoiu-Yanis-Daniel](https://github.com/yanisbuzatoiu/tema-python-e66/tree/E66-Buzatoiu-Yanis-Daniel), în directorul studentului. |
 | Referințe suplimentare | Secțiunea 6 indică sursele și aplicarea lor în cod. README-ul repository-ului prezintă exemplele propuse cadrului didactic. |
 
 Pentru predare, directorul `Buzatoiu.Yanis.Daniel` se așază în `Shared/rezolvare.tema.de.parcurs/<grupa>/E66/`, în grupa confirmată pe platforma cursului. Subdirectoarele `problema1` și `problema2` conțin sursele ambelor probleme.
@@ -66,4 +66,4 @@ Pentru predare, directorul `Buzatoiu.Yanis.Daniel` se așază în `Shared/rezolv
 - **Matplotlib.** Tabelul de markeri identifică diamantul. Exemplul Flask arată cum se salvează o figură ca PNG în memorie cu `BytesIO`. Pagina E66 încorporează astfel cele trei grafice din CSV. [Markers](https://matplotlib.org/stable/api/markers_api.html) · [Embed in a web application server](https://matplotlib.org/stable/gallery/user_interfaces/web_application_server_sgskip.html)
 - **Flask.** Clientul de test cere ruta `/` din pytest. În proiect, testul verifică răspunsul HTTP 200 și cele trei imagini din pagină. [Quickstart](https://flask.palletsprojects.com/en/stable/quickstart/) · [Testing Flask Applications](https://flask.palletsprojects.com/en/stable/testing/)
 - **pytest.** Exemplul cu `capsys.readouterr().out` permite verificarea exactă a afișării. La problema 1, testul dă managerului două taskuri și verifică lista celor două stări în ordinea lor. [Capturing stdout and stderr](https://docs.pytest.org/en/stable/how-to/capture-stdout-stderr.html)
-- **ChatGPT.** Asistență la verificarea proiectului, structurarea testelor și redactarea documentației.
+- **ChatGPT.** Asistență la verificarea proiectului și structurarea testelor. [Sinteza discuției de lucru și deciziile verificabile în cod](https://github.com/yanisbuzatoiu/tema-python-e66/blob/E66-Buzatoiu-Yanis-Daniel/ASISTENTA_AI.md)

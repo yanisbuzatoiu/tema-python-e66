@@ -40,4 +40,4 @@ python -m pytest -q
 git clone -b E66-Buzatoiu-Yanis-Daniel Istoric_E66.bundle proiect-E66-git
 ```
 
-Pentru bonusul complet, ramura se publică pe GitHub și se adaugă URL-ul în documentația de predare.
+Codul și istoricul proiectului pot fi consultate pe GitHub. [Repository](https://github.com/yanisbuzatoiu/tema-python-e66) · [Ramura E66-Buzatoiu-Yanis-Daniel](https://github.com/yanisbuzatoiu/tema-python-e66/tree/E66-Buzatoiu-Yanis-Daniel)
