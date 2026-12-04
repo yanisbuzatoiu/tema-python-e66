@@ -1,6 +1,6 @@
 # Tema de parcurs Python · E66
 
-Buzațoiu Yanis Daniel · proiect individual. Ramura studentului este `E66-Buzatoiu-Yanis-Daniel`.
+Buzațoiu Yanis Daniel · proiect individual. Soluțiile sunt în directorul studentului, pe [ramura E66-Buzatoiu-Yanis-Daniel](https://github.com/yanisbuzatoiu/tema-python-e66/tree/E66-Buzatoiu-Yanis-Daniel).
 
 | Componentă | Unde se verifică |
 | --- | --- |
